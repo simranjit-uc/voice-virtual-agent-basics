@@ -2,7 +2,11 @@
 
 A voice agent in Python that listens through your microphone, understands the caller with **rule-based NLU** (no LLM), reads and updates a **SQLite** database, and talks back with **Deepgram** streaming speech-to-text and text-to-speech.
 
-This is the code for **Part 2** of the Voice AI Agent series on [learnuccollab.com](https://learnuccollab.com).
+This is the code for **Part 2** of the Voice AI Agent series on [learnuccollab.com](https://learnuccollab.com). The blog post explains the code & architecture in much greater detail so don't forget to visit it.
+
+- **Blog post**: [Voice Virtual Agent: Rule-Based NLU, SQLite and Deepgram in Python (Part 2)](https://learnuccollab.com/2026/12/18/voice-virtual-agent-rule-based-nlu-sqlite-python-part-2/)
+- **YouTube video**: Currently work in progress. Meanwhile check out other [videos](https://www.youtube.com/@learnuccollab)
+- **Part 1** - [Voice Virtual Agent Basics: Streaming STT and TTS with Deepgram in Python (Part 1)](https://learnuccollab.com/2026/11/29/voice-ai-agent-basics-streaming-stt-and-tts-with-deepgram-in-python/)
 
 > **All patient data in this project is synthetic.** This is a learning and test-bed project. It is not safe to put in front of real patients (see [Limitations](#limitations)).
 
@@ -185,10 +189,3 @@ Notes:
 | Audio stutters | Raise `PREBUFFER_MS` |
 | Turns end too early or too late | Tune `ENDPOINTING_MS`. The log shows which signal ended each turn |
 | No appointment times offered | The `slots` table needs open rows with `start` in the future |
-
----
-
-## Blog and Youtube Series
-
-1. Part 1: [Blog](https://learnuccollab.com/2026/11/29/voice-ai-agent-basics-streaming-stt-and-tts-with-deepgram-in-python/), [Youtube Video](https://www.youtube.com/watch?v=bvQTTP5cakk&pp=ygUNbGVhcm51Y2NvbGxhYg%3D%3D)
-2. **Part 2 (this repo):** [Blog]()
